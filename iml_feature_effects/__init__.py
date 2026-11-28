@@ -1,9 +1,18 @@
 from iml_feature_effects.data import Dataset, get_datasets, load_concrete, load_insurance, load_yacht
-from iml_feature_effects.effects import EffectProperty, FeatureEffect, PartialDependence, Roughness
+from iml_feature_effects.effects import (
+    AccumulatedLocalEffects,
+    EffectProperty,
+    FeatureEffect,
+    PartialDependence,
+    Roughness,
+    feature_grid,
+    ice_matrix,
+)
 from iml_feature_effects.evaluate import evaluate
 from iml_feature_effects.models import complexity, family, get_models
 
 __all__ = [
+    "AccumulatedLocalEffects",
     "Dataset",
     "EffectProperty",
     "FeatureEffect",
@@ -12,8 +21,10 @@ __all__ = [
     "complexity",
     "evaluate",
     "family",
+    "feature_grid",
     "get_datasets",
     "get_models",
+    "ice_matrix",
     "load_concrete",
     "load_insurance",
     "load_yacht",
