@@ -6,7 +6,7 @@ world. We train models from underfit to overfit on three datasets, look at how t
 and measure how trustworthy the explanations are.
 
 **We aim for the 2 bonus points** with our own question (section 6): *can we see from the explanations
-alone, without a test set, that a model is overfit?*
+alone, without test labels, that a model is overfit?*
 
 ---
 
@@ -124,9 +124,11 @@ steep rise). But even a well fit model can hide things:
 ## 6. Our question for 2 bonus points: can explanations reveal overfitting?
 
 **Question.** If a model is overfit, are its explanations measurably worse? If yes, the measures from
-section 4 could warn a user that a model is overfit **without a test set**, just by looking at the
-explanations. We also ask a related question (C): if you retrain the same model on slightly different
-data, does it tell the same story?
+section 4 could warn a user that a model is overfit **without test labels**, just by looking at the
+explanations. Continuity, PDP spread and ALE spread only need the fitted model and feature values (here of
+the test inputs), never a target; refit spread only needs the training data. So all of them could be
+computed without labelled test data. We also ask a related question (C): if you retrain the same
+model on slightly different data, does it tell the same story?
 
 **Method.** For all 45 models (3 datasets × 3 families × 5 complexities) we compute the generalisation gap
 (train R² − test R²) and each measure, and the Spearman rank correlation between them
@@ -157,7 +159,7 @@ plain complexity level (0–4) with the gap.
 
 **What this means in reality.** If the ICE curves of very similar samples look very different, or the PDP
 changes a lot when it is computed on another background sample, the model is probably overfit, and its
-feature effects should not be trusted, even if nobody has a test set at hand.
+feature effects should not be trusted, even if there is no labelled test data at hand.
 
 ## 7. Limitations
 
