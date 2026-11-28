@@ -1,7 +1,7 @@
 from iml_feature_effects.data import Dataset, get_datasets, load_concrete, load_insurance, load_yacht
 from iml_feature_effects.effects import EffectProperty, FeatureEffect, PartialDependence, Roughness
 from iml_feature_effects.evaluate import evaluate
-from iml_feature_effects.models import SubsampledRegressor, get_models
+from iml_feature_effects.models import complexity, family, get_models
 
 __all__ = [
     "Dataset",
@@ -9,8 +9,9 @@ __all__ = [
     "FeatureEffect",
     "PartialDependence",
     "Roughness",
-    "SubsampledRegressor",
+    "complexity",
     "evaluate",
+    "family",
     "get_datasets",
     "get_models",
     "load_concrete",
