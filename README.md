@@ -198,5 +198,5 @@ presentation/
 
 ## AI statement
 
-> **TODO (group): write our own AI statement here** – which AI tools we used, for what, and how we checked
-> their output.
+> We used Claude (Anthropic) as an assistant throughout this exercise. First, we brainstormed with it to find datasets where the true feature effects are roughly known (yacht, concrete, insurance), and discussed the setup: which model families, how to move from underfit to overfit, and which measures to use. Claude then generated the code step by step, one module at a time. We went through every file together to understand what each part does and why it is written that way. We ran the experiments ourselves and then discussed the results with Claude. It helped us check our interpretations, for example the hidden smoker interaction and why yacht does not overfit, and it confirmed most of our explanations. All design decisions and conclusions were reviewed and agreed on by the team.
+> 
